@@ -197,7 +197,7 @@ function ConteudoHistorico({ usuario }: { usuario: Usuario }) {
           </select>
         </div>
 
-        <table style={{ width: "100%", borderCollapse: "collapse" }}>
+        <table className="tabela">
           <thead>
             <tr>
               <th align="left">Data</th>

@@ -114,7 +114,7 @@ foram revisados. O que falta é trabalho de infraestrutura/plataforma
 
 ## O que falta fazer (lista de trabalho)
 
-1. Exportação CSV (dashboard e planos de ação) — hoje só JSON em Configurações.
+1. Exportação CSV do Dashboard (os Planos de Ação já exportam em CSV; Configurações exporta as avaliações em JSON).
 2. Considerar Cloud Functions (Firebase Admin SDK) se precisar de reset
    de senha direto por admin, como no app original.
 3. Deploy no Vercel — ✅ já feito, em produção em
@@ -168,3 +168,19 @@ Variáveis `NEXT_PUBLIC_*` valem a partir do próximo build/deploy.
   Auth e do documento em `usuarios` (script `criar-usuarios.js`, fora do repositório).
 - Só desligue o provedor e-mail/senha no Firebase **depois** de confirmar o acesso pelo Hub em produção.
 - Configurações é só para admin/supervisora (não há mais troca de senha no app).
+
+
+---
+
+## Planos de Ação (layout renovado)
+
+- Resumo no topo (planos no filtro, em aberto, prioridade alta, vencidos).
+- Filtros em botões liga/desliga com contagem: loja, status, prioridade e "somente vencidos", mais busca por
+  texto e ordenação. Sem botão ligado num grupo = sem filtro. O padrão mostra os planos em aberto, como no app original.
+- Lista compacta: cada plano abre como um painel com a ação sugerida e o formulário de edição.
+  Mostra 20 por vez ("Mostrar mais"). O plano salvo fica no lugar até ser fechado.
+- Regras do app original mantidas: mudar o prazo ou reprogramar exige registrar o motivo; o texto padrão
+  gerado pelo sistema aparece como campo vazio.
+- Exportar CSV do resultado filtrado (separador ";", pronto para o Excel em português).
+- Gestoras só visualizam os planos.
+- Tabelas do Histórico e do Dashboard com o mesmo visual (classe `.tabela`) e menu em linha no celular.

@@ -192,7 +192,7 @@ function ConteudoDashboard({ usuario }: { usuario: Usuario }) {
             </div>
 
             <h2>Última fotografia por loja</h2>
-            <table style={{ width: "100%", borderCollapse: "collapse" }}>
+            <table className="tabela">
               <thead>
                 <tr>
                   <th align="left">Loja</th>
@@ -234,7 +234,7 @@ function ConteudoDashboard({ usuario }: { usuario: Usuario }) {
               </Scatter>
             </ScatterChart>
 
-            <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "1rem" }}>
+            <table className="tabela" style={{ marginTop: "1rem" }}>
               <thead>
                 <tr>
                   <th align="left">Loja</th>

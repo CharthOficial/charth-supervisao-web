@@ -138,7 +138,7 @@ export function actionSuggestion(
   if (porSecao.acao) return porSecao;
 
   return {
-    acao: `Tratar o ponto indicado: ${perguntaLabel}. Definir causa, responsável, prazo e evidência de correção.`,
+    acao: `Tratar o ponto indicado: ${perguntaLabel.replace(/[?.!\s]+$/, "")}. Definir causa, responsável, prazo e evidência de correção.`,
     evidencia: porSecao.evidencia,
   };
 }
