@@ -173,7 +173,13 @@ export default function PlanosDeAcaoView({
         />
         <FiltroChips
           rotulo="Prazo"
-          opcoes={[{ valor: "vencidos", rotulo: "Somente vencidos" }]}
+          opcoes={[
+            {
+              valor: "vencidos",
+              rotulo: "Somente vencidos",
+              contagem: filtrar(planos, { ...filtros, soVencidos: false }).filter(estaVencido).length,
+            },
+          ]}
           selecionados={filtros.soVencidos ? ["vencidos"] : []}
           onAlternar={() => mudar({ soVencidos: !filtros.soVencidos })}
         />
