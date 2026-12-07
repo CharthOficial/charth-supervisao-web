@@ -6,7 +6,7 @@
 export const APP_NAME = "CHARTH – Supervisão Varejo";
 
 export const STORES = ["Cidade Jardim", "Vila da Serra", "Diamond", "Barigui"] as const;
-export const MANAGERS = ["Natasha", "Jéssica", "Ingrid", "Fernanda"] as const;
+export const MANAGERS = ["Marina Dias", "Jéssica", "Ingrid", "Fernanda"] as const;
 
 export const ROLE_ADMIN = "admin";
 export const ROLE_SUPERVISORA = "supervisora";
